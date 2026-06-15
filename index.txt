@@ -1,0 +1,44 @@
+# 🎨 Design System - Desafio DIO
+
+Este repositório contém a entrega do desafio proposto pela DIO (Digital Innovation One), onde o objetivo foi construir um **Design System completo** com base em um wireframe previamente desenvolvido.
+
+## 🚀 Objetivo do Projeto
+
+O desafio consiste em criar um Design System funcional, organizado e reutilizável, incluindo:
+
+- Guia de cores (Color System)
+- Tipografia
+- Componentes UI
+- Estados de interação (hover, active, disabled)
+- Consistência visual para uso em produtos digitais
+
+O projeto tem como base o wireframe desenvolvido no desafio anterior.
+
+## 🧠 Ferramenta Utilizada
+
+- Figma
+
+## 🔗 Link do Projeto
+
+Acesse o Design System no Figma:
+
+👉 https://www.figma.com/design/Ja5tRl9PRWy0LYtTLpbdnN/Sem-t%C3%ADtulo?node-id=0-1&t=9n9a70Jd95trylMr-1
+
+## 📌 Estrutura do Design System
+
+Este Design System foi estruturado considerando:
+
+- 🎨 Paleta de cores consistente
+- 🔤 Hierarquia tipográfica
+- 🧩 Componentes reutilizáveis
+- 📐 Padronização de espaçamentos
+- ⚙️ Estados de interação dos componentes
+
+
+## 🧑‍💻 Autor Leonardo Machado
+
+Projeto desenvolvido como parte de um desafio prático da plataforma DIO.
+
+---
+
+📌 *Este projeto faz parte da minha jornada de evolução em UX/UI Design e Product Design.*
